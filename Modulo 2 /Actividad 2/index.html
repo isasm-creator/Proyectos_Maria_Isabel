@@ -1,0 +1,76 @@
+<!-- doctype es para indicarle al navegador que leerá un doc html -->
+<!DOCTYPE html>
+<!-- lang="es" está diciendo que es en español-->
+<html lang ="es">
+
+
+<head>
+    <!-- Esta etiqueta no es visible, va información del documento-->
+<meta charset = "UTF-8"><!-- Es para poder colocar símbolos como la ñ-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/> <!--esta etiqueta dice al navegador como debe mostrarse 
+la pagina en dispositivos moviles -->
+<meta name="owner" content="Isabel y Ana"/><!--Indica quien es dueño de esta página-->
+<meta name="description" content="pagina para aprender"/>
+<meta name="keywords" content="HTML,CSS, Javascript "/>
+
+<title>Aprendiendo HTML</title> <!-- Título, lo que sale en la barra de arriba en la página -->
+ <!-- Style es para agregar estilos CSS -->
+
+
+</head>
+  
+<body><!--Cuerpo-->>
+    <header><!-- Esta es una parte visible para quien visite nuestra página, por el contrario de head que no se ve-->
+        <h1 style="background-color: aqua;"> Bienvenidos a nuestra primera página </h1> <!--Encabezado  de nivel 1, osea el más grande de los 6 que se usan-->
+    </header>
+
+    <section><!-- Agrupa contenido relacionado con un tema específico -->
+      <h2 style="font-size: medium; background-color: blueviolet; font-style: italic;color: brown; "> Les cuento un poco sobre mí</h2><!-- Encabezado de nivel 2 -->
+        <!-- <p> es para los párrafos-->
+      <p>Ana María: Estoy aprendiendo frontend, este es un gran desafío 
+        para mí porque siempre tuve el concepto de que programar es muy complicado,
+        sin embargo, cuando hecho a volar mi imaginación y pienso en todos los proyectos
+        bellos que puedo hacer, ese miedo se desvanece. 
+
+      </p>
+      <p>
+        Isabel: En este curso estoy aprendiendo Front- End, y espero lograr
+        desarrollar paginas con rapidez y calidad. Nunca he estudiado sobre esto, es mi
+        primera vez en todo, pero me siento a gusto porque mis compañeros me ayudan en lo 
+        que no logro comprender facilmente.
+      </p>
+
+      <article><!-- Es para contenido independiente, como una noticia o publicación -->
+
+        <h3>Un proyecto que me gustaría hacer</h3>
+        <p>
+           Ana María: Se trata de una página de crítica a libros, la idea es que la persona 
+            se pueda autentificar, tener un espacio para reflexiones, con opción de
+            dejarlas públicas o privadas. Por lo que averigué esto se debe conectar a 
+            algo llamado API para obtener los nombres de los libros. 
+        
+        </p>
+        <p>
+           Isabel: Me gustaria crear mi propia pagina web, para tener mi tienda virtual
+            Deseo poder trabajar desde mi casa creando paginas web para negocios de 
+            otras personas, y generar dinero de esta manera.
+        </p>
+
+      </article>
+    </section>
+    <aside><!-- Contenido complementario o lateral, en este caso es un dato curioso -->
+        <h3> Dato interesante </h3>
+        <p>
+            ¿Sabías que? Leer durante solo 6 minutos al día puede reducir el estrés en un 60%, 
+            disminuir la frecuencia cardíaca y relajar los músculos.
+            Además fortalece las conexiones cerebrales, 
+            lo que ayuda a prevenir el deterioro cognitivo con la edad.
+        </p>
+
+    </aside>
+    <footer><!-- pie de página --> 
+        <p>Entre líneas | Creada por [Ana María] & [Isabel]</p>
+
+    </footer>
+</body>
+ </html>

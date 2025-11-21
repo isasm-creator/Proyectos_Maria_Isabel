@@ -1,0 +1,38 @@
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-align: center;
+}
+body {
+    background-image: url( https://images.unsplash.com/photo-1663970206579-c157cba7edda?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE0fHx8ZW58MHx8fHx8) 
+}
+h1 {
+    font-family: roboto; 
+}
+    li {
+    color: green;
+}
+.tipo1 {
+    
+}
+
+#probando {
+    font-weight: bold;
+    font-style: oblique;
+    font-size: 24px;
+    color: rgb(from color r g b) ;
+    text-align: end;
+ font-family: 'Courier New', Courier, monospace;
+}
+
+ul {
+    list-style-type: square;
+}
+#perrito {
+    width:500px;
+    display: block;
+    margin: ;
+}

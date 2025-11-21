@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trabajando con Bootstrap 4</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous" />
+
+    <!-- jQuery -->
+    <script defer src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js"
+        integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj"
+        crossorigin="anonymous"></script>
+    <!-- Bootstrap JS -->
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct"
+        crossorigin="anonymous"></script>
+    <!-- Mi JS -->
+    <script defer src="./assets/js/old-bootstrap.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="my-4">
+            <h1 class="display-1">Tooltip de Bootstrap</h1>
+            <!-- ======================================= -->
+            <!-- Objetivo: Usar tooltip y popovers de Bootstrap -->
+            <!-- ======================================= -->
+            <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="right"
+                title="Haz click aquí" data-animation="false">
+                Tooltip a la derecha
+            </button>
+        </div>
+        <div class="my-4">
+            <h4>Popovers de Bootstrap</h4>
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover"
+                data-placement="left" data-content="Mensaje dentro del Popover">
+                Popover on left
+            </button>
+        </div>
+    </div>
+
+    <hr />
+
+    <!-- ======================================= -->
+    <!-- 3. EJERCICIO FINAL -->
+    <!-- Objetivo: Manipular el DOM con eventos y capturar datos desde un formulario -->
+    <!-- ======================================= -->
+
+    <section class="container my-4">
+        <div id="box1">
+            <h2>Título de la caja 1</h2>
+        </div>
+        <div id="box2">
+            <p>Párrafo de la caja 2</p>
+        </div>
+
+        <form class="border rounded p-2" id="userForm">
+            <div class="form-group">
+                <label for="inputEmail">Email</label>
+                <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp" required />
+            </div>
+            <div class="form-group">
+                <label for="inputName">Nombre</label>
+                <input type="text" class="form-control" id="inputName" required />
+            </div>
+
+            <button type="submit" id="formBtn" class="btn btn-primary" data-toggle="tooltip" data-placement="right"
+                title="Haz click aquí para enviar tus datos">
+                Enviar
+            </button>
+        </form>
+
+        <div class="my-3">
+            <button id="btn1" class="btn btn-primary">Accion 1</button>
+            <button id="btn2" class="btn btn-secondary">Accion 2</button>
+        </div>
+
+        <div id="content">
+            <h3 id="text">
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Dolor earum
+                exercitationem, libero quos vitae natus dicta aperiam voluptates
+                corporis. Facilis.
+            </h3>
+        </div>
+    </section>
+</body>
+
+</html>

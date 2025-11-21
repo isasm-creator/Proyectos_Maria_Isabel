@@ -1,0 +1,18 @@
+body{ 
+    background-color: lightblue;
+}
+
+h1, h2, h3, h4, h5, h6{
+    color: red;
+}
+#imagen{ 
+    display: block;
+    width: 400px; 
+    height: 300px;
+    
+    margin: auto;
+
+}
+.centrado{
+    text-align: center;
+}

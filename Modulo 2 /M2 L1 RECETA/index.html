@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arroz con huevo</title>
+  </head>
+  <body>
+    <!-- Titulo principal de la receta -->
+    <h1>Arroz con huevo</h1>
+
+    <!-- Ingredientes -->
+    <h2>Ingredientes</h2>
+    <ul>
+      <li>2 tazas de arroz</li>
+      <li>2 huevos</li>
+      <li>2 cucharadas de aceite</li>
+      <li>Sal</li>
+      <li>Agua</li>
+    </ul>
+
+    <h2>Información Nutricional</h2>
+    <table style="border: 1px solid black; border-collapse: collapse;"> 
+      <!-- Encabezado de tabla -->
+      <thead>
+        <tr>
+          <th>Nutriente</th>
+          <th>Cantidad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Calorías</td>
+          <td>350 kcal</td>
+        </tr>
+        <tr>
+          <td>Grasas</td>
+          <td>8g</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Formulario de contacto -->
+    <h2>Formulario de contacto</h2>
+    <form action="#" method="post">
+      <!-- Nombre del usuario -->
+      <div>
+        <label for="nombre">Nombre del usuario</label>
+        <input type="text" id="nombre" name="nombre" />
+      </div>
+      <div>
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" name="password" required />
+      </div>
+
+      <!-- Intereses - checkbox -->
+      <h3>Intereses</h3>
+      <div>
+        <input
+          type="checkbox"
+          id="decoracion"
+          name="intereses"
+          value="decoracion"
+        />
+        <label for="decoracion">Decoración</label>
+      </div>
+      <div>
+        <input type="checkbox" name="intereses" id="cocina" value="cocina" />
+        <label for="cocina">Cocina</label>
+      </div>
+
+      <!-- Tipo de usuario - radio button -->
+      <h3>Tipo de usuario</h3>
+      <div>
+        <input type="radio" name="tipo_usuario" id="creador" value="creador" />
+        <label for="creador">Creador de contenido</label>
+      </div>
+      <div>
+        <input
+          type="radio"
+          name="tipo_usuario"
+          id="empresario"
+          value="empresario"
+        />
+        <label for="empresario">Empresario</label>
+      </div>
+      <!-- Botón de envío de formulario -->
+      <div>
+        <!-- <input type="submit" value="Enviar" /> -->
+        <button type="submit">Enviar</button>
+      </div>
+    </form>
+  </body>
+</html>
